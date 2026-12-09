@@ -10,7 +10,7 @@ changed.
 | Original work | office-website — <https://github.com/baotlake/office-website>, commit `d970460ca9465085618b73a2b47ef1a1dfbdcd0d` (2026-04-25, "fix: about page") |
 | Modified by | 313DEVGRP |
 | Modified between | 2026-11-04 and 2026-12-09 |
-| This version | `office/` = `office/` of the A-RMS Frontend-Web repository at commit `e6d3cda1b74167355afa829cfdb5dd516553f02c` (2026-12-09) |
+| This version | `office/` = `office/` of the A-RMS Frontend-Web repository at commit `1fbb27049a0380d9e2e7d31f8d5c0cf7cf15b7d1` (2026-12-09) |
 
 To see every line that changed, compare `office/` with the original commit:
 
@@ -49,6 +49,7 @@ The commit references below are commits of the Frontend-Web repository.
 | 2026-12-08 | Pretendard font pack; font-pack tool update. | `78276e2ba`, `30f728830` |
 | 2026-12-09 | "Save to server" for PDFs: the editor's PDF changes are applied to the original PDF with x2t; x2t worker build updated from CryptPad onlyoffice-x2t-wasm `v8.3.0+0` to `v9.3.0+0` (`public/x2t-1/`). | `0872d444a`, `3130c7ceb`, `b24c41c23` |
 | 2026-12-09 | Comment author is the signed-in A-RMS user; fix for the author of xlsx cell comments. | `b69ebf41f` |
+| 2026-12-09 | About page: "View on GitHub" links to this repository, the Corresponding Source of the modified version, instead of office-website. | `1fbb27049` |
 
 Changes that were made and later reverted are not listed.
 

@@ -2,7 +2,7 @@
 
 This repository publishes the **Corresponding Source** of **A-RMS Office**, the
 web office editor that A-RMS serves under `/office/` (for example
-`https://www.a-rms.net/office/`), together with the licence notices, the record
+`https://www.wikiof.com/office/`), together with the licence notices, the record
 of modifications and the build and installation instructions that the GNU
 Affero General Public License v3.0 (AGPL-3.0) asks for.
 
@@ -32,9 +32,8 @@ AGPL-3.0.
 
 `office/` is identical, file for file, to the `office/` directory of the A-RMS
 Frontend-Web repository (`313DEVGRP/Java-Service-Tree-Framework-Frontend-Web`)
-at commit `e6d3cda1b74167355afa829cfdb5dd516553f02c` (branch `dev`,
-2026-12-09). The last change to `office/` in that repository is commit
-`b69ebf41f` of 2026-12-09.
+at commit `1fbb27049a0380d9e2e7d31f8d5c0cf7cf15b7d1` (branch `dev`,
+2026-12-09), which is also the last change to `office/` in that repository.
 
 The original work is office-website at commit
 `d970460ca9465085618b73a2b47ef1a1dfbdcd0d` (2026-04-25).

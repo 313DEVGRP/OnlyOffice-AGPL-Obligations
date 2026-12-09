@@ -37,7 +37,7 @@ export function AboutView() {
             )}
           </p>
           <a
-            href="https://github.com/baotlake/office-website"
+            href="https://github.com/313DEVGRP/OnlyOffice-AGPL-Obligations"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center text-sm font-semibold text-primary hover:underline"
