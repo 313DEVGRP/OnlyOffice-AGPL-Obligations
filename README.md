@@ -32,7 +32,7 @@ AGPL-3.0.
 
 `office/` is identical, file for file, to the `office/` directory of the A-RMS
 Frontend-Web repository (`313DEVGRP/Java-Service-Tree-Framework-Frontend-Web`)
-at commit `1fbb27049a0380d9e2e7d31f8d5c0cf7cf15b7d1` (branch `dev`,
+at commit `0064450437eefa4e022beef6900d8f83a891e876` (branch `dev`,
 2026-12-09), which is also the last change to `office/` in that repository.
 
 The original work is office-website at commit

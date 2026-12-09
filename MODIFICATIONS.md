@@ -10,7 +10,7 @@ changed.
 | Original work | office-website — <https://github.com/baotlake/office-website>, commit `d970460ca9465085618b73a2b47ef1a1dfbdcd0d` (2026-04-25, "fix: about page") |
 | Modified by | 313DEVGRP |
 | Modified between | 2026-11-04 and 2026-12-09 |
-| This version | `office/` = `office/` of the A-RMS Frontend-Web repository at commit `1fbb27049a0380d9e2e7d31f8d5c0cf7cf15b7d1` (2026-12-09) |
+| This version | `office/` = `office/` of the A-RMS Frontend-Web repository at commit `0064450437eefa4e022beef6900d8f83a891e876` (2026-12-09) |
 
 To see every line that changed, compare `office/` with the original commit:
 
@@ -29,7 +29,7 @@ The commit references below are commits of the Frontend-Web repository.
 | 2026-11-04 | Imported office-website at the original commit above. | `2ab520c3c` |
 | 2026-11-04 | Served under the context root `/office`: Next.js `basePath`, and the `/office` prefix on logo, template, x2t and editor-file URLs. | `62b371fd8`, `df850eaec` |
 | 2026-11-04 | Editor request proxy resolves the editor frame's relative requests against the editor's base URL; the missing sprite `formats@2.5x.svg` is answered with an empty SVG; external links fixed for `/office`. | `62b371fd8`, `d7622fc7f`, `68c298580` |
-| 2026-11-04 | Editor header: office-website's own logo images removed; the editor is configured with `customization.logo.visible: false`. | `ea5c51bf6` |
+| 2026-11-04 | Editor header: office-website's own logo images removed; the editor was configured with `customization.logo.visible: false` (undone on 2026-12-09, see below). | `ea5c51bf6` |
 | 2026-11-04 | "Import" item in the editor's File menu opens a local file in the editor. | `15cc37dad` |
 | 2026-11-05 | Product name and page texts changed to "A-RMS Office"; build output (`_next`) excluded from type checking; pnpm build-script allow list. | `00186d5d8`, `a48b542cc`, `7c05a65a8` |
 | 2026-11-07 | New blank documents use Arial as their default font. | `02a029fd6` |
@@ -50,12 +50,14 @@ The commit references below are commits of the Frontend-Web repository.
 | 2026-12-09 | "Save to server" for PDFs: the editor's PDF changes are applied to the original PDF with x2t; x2t worker build updated from CryptPad onlyoffice-x2t-wasm `v8.3.0+0` to `v9.3.0+0` (`public/x2t-1/`). | `0872d444a`, `3130c7ceb`, `b24c41c23` |
 | 2026-12-09 | Comment author is the signed-in A-RMS user; fix for the author of xlsx cell comments. | `b69ebf41f` |
 | 2026-12-09 | About page: "View on GitHub" links to this repository, the Corresponding Source of the modified version, instead of office-website. | `1fbb27049` |
+| 2026-12-09 | About page: a "License" section with the Appropriate Legal Notices (copyright, free software under the AGPL-3.0, no warranty) and links to the licence text (`public/LICENSE.txt`, served as `/office/LICENSE.txt`), to this repository and to [NOTICE.md](NOTICE.md); English texts with Korean translations. | `f0ea9c226` |
+| 2026-12-09 | Editor: the ONLYOFFICE logo is shown again. The `customization.logo` setting of 2026-11-04 is removed, and the mock licence sent to the editors reports `customization: false`, as the ONLYOFFICE Community Edition server does, so the editors do not hide or replace the logo (ONLYOFFICE additional terms, section 7(b)). | `006445043` |
 
 Changes that were made and later reverted are not listed.
 
 ## Changed files
 
-Compared with the original commit, 94 files were modified, 2,894 added and 73
+Compared with the original commit, 94 files were modified, 2,895 added and 73
 deleted. Grouped entries:
 
 - `messages/*.json` — 52 locale files modified (texts)
@@ -148,6 +150,7 @@ All other files (A = added, M = modified, D = deleted):
 | M | `package.json` |
 | M | `pnpm-lock.yaml` |
 | A | `pnpm-workspace.yaml` |
+| A | `public/LICENSE.txt` |
 | D | `public/logo-name_black.svg` |
 | D | `public/logo-name_white.svg` |
 | A | `public/sdkjs-plugins/v1/plugins-ui.js` |

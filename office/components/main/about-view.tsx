@@ -1,9 +1,13 @@
 "use client";
 
-import { Github, Info, ShieldCheck, Heart } from "lucide-react";
+import { Github, Info, ShieldCheck, Heart, Scale } from "lucide-react";
 import { useExtracted } from "next-intl";
 import { usePageTitle } from "@/hooks/use-page-title";
+import { BASE_PATH } from "@/utils/editor/utils";
 import { Logo } from "../svg";
+
+/** Corresponding Source of this modified version (AGPL-3.0 sections 6 and 13) */
+const SOURCE_URL = "https://github.com/313DEVGRP/OnlyOffice-AGPL-Obligations";
 
 export function AboutView() {
   const t = useExtracted();
@@ -37,7 +41,7 @@ export function AboutView() {
             )}
           </p>
           <a
-            href="https://github.com/313DEVGRP/OnlyOffice-AGPL-Obligations"
+            href={SOURCE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center text-sm font-semibold text-primary hover:underline"
@@ -70,6 +74,59 @@ export function AboutView() {
               "Our goal is to provide a seamless, local-first office experience while maintaining the highest standards of compatibility and open-source compliance.",
             )}
           </p>
+        </div>
+      </div>
+
+      {/* Appropriate Legal Notices (AGPL-3.0 section 5(d)) */}
+      <div className="p-8 bg-white/5 dark:bg-white/5 border border-border dark:border-white/10 rounded-3xl space-y-4">
+        <div className="flex items-center gap-3">
+          <Scale className="w-5 h-5 text-primary" />
+          <h3 className="text-xl font-bold">{t("License")}</h3>
+        </div>
+        <div className="text-text-secondary dark:text-slate-400 text-sm leading-relaxed space-y-3">
+          <p>
+            {"A-RMS Office — Copyright © 2026 313DEVGRP"}
+            <br />
+            {"office-website — Copyright © the office-website authors"}
+            <br />
+            {"ONLYOFFICE Docs — Copyright © Ascensio System SIA"}
+          </p>
+          <p>
+            {t(
+              "This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License version 3 as published by the Free Software Foundation.",
+            )}
+          </p>
+          <p>
+            {t(
+              "This program is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.",
+            )}
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+          <a
+            href={`${BASE_PATH}/LICENSE.txt`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            {t("Read the license")}
+          </a>
+          <a
+            href={SOURCE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            {t("Get the source code")}
+          </a>
+          <a
+            href={`${SOURCE_URL}/blob/main/NOTICE.md`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            {t("Copyright and third-party notices")}
+          </a>
         </div>
       </div>
     </div>

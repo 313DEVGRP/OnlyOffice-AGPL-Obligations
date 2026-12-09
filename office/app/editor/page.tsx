@@ -557,11 +557,6 @@ export default function Page() {
                 change: false,
               },
             },
-            // Hide the editor header logo (app.js adds "hidden" to #header-logo).
-            // Leaving `logo` out would show the default ONLYOFFICE logo instead.
-            logo: {
-              visible: false,
-            },
             // Web editors have no File > Open (desktop app only). The close item is the
             // documented hook with a custom caption; onRequestClose opens the file picker.
             close: {

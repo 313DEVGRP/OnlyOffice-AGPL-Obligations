@@ -340,7 +340,10 @@ export class EditorServer {
         isAnonymousSupport: true,
         liveViewerSupport: true,
         branding: false,
-        customization: true,
+        // Same as the Community Edition server. web-apps only reads this to let
+        // editorConfig.customization hide or replace the ONLYOFFICE logo and About
+        // info, which the ONLYOFFICE AGPL Section 7(b) terms do not allow (keep the logo).
+        customization: false,
         advancedApi: false,
       },
     });
